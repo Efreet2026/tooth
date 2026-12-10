@@ -1,0 +1,14 @@
+# Секреты и ключи — никогда не в git
+.env
+.env.*
+
+# Файлы, отложенные на удаление
+На удаление/
+
+# Локальные настройки Claude
+.claude/settings.local.json
+
+# Системный мусор
+Thumbs.db
+desktop.ini
+.DS_Store
